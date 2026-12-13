@@ -8,6 +8,12 @@
     "node": ">=24 <25",
     "npm": ">=11 <12"
   },
+  "prettier": {
+    "singleQuote": true,
+    "semi": false,
+    "trailingComma": "all",
+    "printWidth": 100
+  },
   "scripts": {
     "postinstall": "npm exec --workspace apps/desktop -- install-electron",
     "dev:electron": "npm run dev --workspace apps/desktop",
